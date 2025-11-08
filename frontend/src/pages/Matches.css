@@ -1,0 +1,48 @@
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.match-item {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.match-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.status-badge {
+  padding: 5px 15px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.match-details {
+  margin-bottom: 15px;
+}
+
+.exchange-info {
+  margin-bottom: 10px;
+  line-height: 1.8;
+}
+
+.match-score {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.match-actions {
+  display: flex;
+  gap: 10px;
+}
+
